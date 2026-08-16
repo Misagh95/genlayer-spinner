@@ -47,6 +47,14 @@ React:
 - Electric GenLayer blue (`#110fff`) tuned for visibility on light and dark surfaces.
 - Dark mode variant in the standalone SVG via `prefers-color-scheme`.
 
+## Integration
+
+This spinner is production of the **DGDreams — Web3 Space Terminal** at **[dgdreams.space](https://dgdreams.space)** — a multi-chain daily task dashboard across 14 networks with GenLayer AI contracts (Bradbury testnet) and soulbound NFT streaks. It is used as the branded loading state across the GenLayer hub, oracle, market, and escrow pages, and as the GenLayer mark in the dashboard UI and documentation.
+
+- Live site: <https://dgdreams.space>
+- Dashboard repository: <https://github.com/Misagh95/dgdreams>
+- Spinner page in the site: <https://dgdreams.space/genlayer>
+
 ---
 
 Built by [@Misagh95](https://github.com/Misagh95) for the GenLayer ecosystem.
